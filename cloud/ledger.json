@@ -3437,6 +3437,30 @@
       "payout": 10.8108,
       "pnl": 0.8108,
       "settled_at": "2026-11-28T21:22:11.404135+00:00"
+    },
+    {
+      "conditionId": "0xa6baebc146628fdfc58adac1e291633baa86c5818e204c753e1eacc87ad7be96",
+      "strike": 60000.0,
+      "question": "Will the price of Bitcoin be above $60,000 on November 29?",
+      "side": "NO",
+      "entry_price": 0.785,
+      "shares": 12.7389,
+      "stake": 10.0,
+      "placed_at": "2026-11-29T02:27:25.421313+00:00",
+      "settle_ts": 1795971600.0008707,
+      "status": "open"
+    },
+    {
+      "conditionId": "0x132658373016396f442ee6f6d4a6164ac313e71afdf72c36e0da41674df774a4",
+      "strike": 58000.0,
+      "question": "Will the price of Bitcoin be above $58,000 on November 29?",
+      "side": "YES",
+      "entry_price": 0.923,
+      "shares": 10.8342,
+      "stake": 10.0,
+      "placed_at": "2026-11-29T02:27:25.421332+00:00",
+      "settle_ts": 1795971600.0008707,
+      "status": "open"
     }
   ]
 }
