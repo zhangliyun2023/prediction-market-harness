@@ -3520,7 +3520,13 @@
       "stake": 10.0,
       "placed_at": "2026-12-01T11:49:50.435856+00:00",
       "settle_ts": 1796144400.0009024,
-      "status": "open"
+      "status": "settled",
+      "settle_spot": 59648.41,
+      "winning_side": "NO",
+      "won": true,
+      "payout": 13.4318,
+      "pnl": 3.4318,
+      "settled_at": "2026-12-02T10:11:58.726919+00:00"
     },
     {
       "conditionId": "0xbaeea0ac7daa1b9921dc001a86a8d1f1ea4cc308f8c64be8638f2610118d3bcf",
@@ -3532,6 +3538,24 @@
       "stake": 10.0,
       "placed_at": "2026-12-01T11:49:50.435875+00:00",
       "settle_ts": 1796144400.0009024,
+      "status": "settled",
+      "settle_spot": 59648.41,
+      "winning_side": "NO",
+      "won": false,
+      "payout": 0.0,
+      "pnl": -10.0,
+      "settled_at": "2026-12-02T10:11:58.726936+00:00"
+    },
+    {
+      "conditionId": "0x558d67f4264d725e7d011d89645cb99404f82d4e54c0b187b1954ca2eda49b10",
+      "strike": 58000.0,
+      "question": "Will the price of Bitcoin be above $58,000 on December 2?",
+      "side": "YES",
+      "entry_price": 0.9145,
+      "shares": 10.9349,
+      "stake": 10.0,
+      "placed_at": "2026-12-02T10:11:57.973482+00:00",
+      "settle_ts": 1796230800.0007486,
       "status": "open"
     }
   ]
