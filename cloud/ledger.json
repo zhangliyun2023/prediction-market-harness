@@ -3653,6 +3653,18 @@
       "payout": 11.1049,
       "pnl": 1.1049,
       "settled_at": "2026-12-08T01:20:38.260892+00:00"
+    },
+    {
+      "conditionId": "0x0177a0d2578b49215dc160af4a508f46cb000000000000000000000000000000",
+      "strike": 50000.0,
+      "question": "Will the price of Bitcoin be above $50,000 on December 8?",
+      "side": "NO",
+      "entry_price": 0.934,
+      "shares": 10.7066,
+      "stake": 10.0,
+      "placed_at": "2026-12-08T12:08:36.263178+00:00",
+      "settle_ts": 1796749200.0007823,
+      "status": "open"
     }
   ]
 }
