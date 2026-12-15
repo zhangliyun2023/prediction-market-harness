@@ -3772,7 +3772,13 @@
       "stake": 10.0,
       "placed_at": "2026-12-15T03:39:37.186528+00:00",
       "settle_ts": 1797354000.0008101,
-      "status": "open"
+      "status": "settled",
+      "settle_spot": 44287.13,
+      "winning_side": "NO",
+      "won": true,
+      "payout": 10.6952,
+      "pnl": 0.6952,
+      "settled_at": "2026-12-15T23:51:27.018458+00:00"
     }
   ]
 }
