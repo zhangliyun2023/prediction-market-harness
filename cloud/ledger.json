@@ -3905,6 +3905,18 @@
       "payout": 10.7585,
       "pnl": 0.7585,
       "settled_at": "2026-12-19T18:43:06.431091+00:00"
+    },
+    {
+      "conditionId": "0x01432e50df9c1fe210c9325e8607669244000000000000000000000000000000",
+      "strike": 48000.0,
+      "question": "Will the price of Bitcoin be above $48,000 on December 20?",
+      "side": "NO",
+      "entry_price": 0.8095,
+      "shares": 12.3533,
+      "stake": 10.0,
+      "placed_at": "2026-12-20T00:04:41.805722+00:00",
+      "settle_ts": 1797786000.0010996,
+      "status": "open"
     }
   ]
 }
