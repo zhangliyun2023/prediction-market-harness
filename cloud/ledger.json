@@ -4049,6 +4049,30 @@
       "payout": 12.7389,
       "pnl": 2.7389,
       "settled_at": "2026-12-22T20:57:46.279594+00:00"
+    },
+    {
+      "conditionId": "0x01d8c08656fcd64a0524f2bcf7aa7dc0eb000000000000000000000000000000",
+      "strike": 46000.0,
+      "question": "Will the price of Bitcoin be above $46,000 on December 23?",
+      "side": "NO",
+      "entry_price": 0.185,
+      "shares": 54.0541,
+      "stake": 10.0,
+      "placed_at": "2026-12-23T01:10:41.097941+00:00",
+      "settle_ts": 1798045200.0008311,
+      "status": "open"
+    },
+    {
+      "conditionId": "0x017bc5c6d319823c85f7f942c705036f17000000000000000000000000000000",
+      "strike": 50000.0,
+      "question": "Will the price of Bitcoin be above $50,000 on December 23?",
+      "side": "YES",
+      "entry_price": 0.0695,
+      "shares": 143.8849,
+      "stake": 10.0,
+      "placed_at": "2026-12-23T01:10:41.097959+00:00",
+      "settle_ts": 1798045200.0008311,
+      "status": "open"
     }
   ]
 }
