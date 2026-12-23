@@ -4073,6 +4073,18 @@
       "placed_at": "2026-12-23T01:10:41.097959+00:00",
       "settle_ts": 1798045200.0008311,
       "status": "open"
+    },
+    {
+      "conditionId": "0x01d8c08656fcd64a0524f2bcf7aa7dc0eb000000000000000000000000000000",
+      "strike": 46000.0,
+      "question": "Will the price of Bitcoin be above $46,000 on December 23?",
+      "side": "YES",
+      "entry_price": 0.805,
+      "shares": 12.4224,
+      "stake": 10.0,
+      "placed_at": "2026-12-23T14:57:49.840933+00:00",
+      "settle_ts": 1798045200.0011365,
+      "status": "open"
     }
   ]
 }
