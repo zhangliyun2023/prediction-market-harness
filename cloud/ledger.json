@@ -4132,7 +4132,13 @@
       "stake": 10.0,
       "placed_at": "2026-12-25T00:35:17.886046+00:00",
       "settle_ts": 1798218000.000783,
-      "status": "open"
+      "status": "settled",
+      "settle_spot": 49452.82,
+      "winning_side": "NO",
+      "won": false,
+      "payout": 0.0,
+      "pnl": -10.0,
+      "settled_at": "2026-12-25T20:10:29.116936+00:00"
     },
     {
       "conditionId": "0x01d4f96d5d5e6c6ed603428bef33de121f000000000000000000000000000000",
@@ -4144,7 +4150,13 @@
       "stake": 10.0,
       "placed_at": "2026-12-25T00:35:17.886063+00:00",
       "settle_ts": 1798218000.000783,
-      "status": "open"
+      "status": "settled",
+      "settle_spot": 49452.82,
+      "winning_side": "YES",
+      "won": false,
+      "payout": 0.0,
+      "pnl": -10.0,
+      "settled_at": "2026-12-25T20:10:29.116956+00:00"
     },
     {
       "conditionId": "0x0118edad3ae7379d5e785f6550efe91752000000000000000000000000000000",
@@ -4156,7 +4168,13 @@
       "stake": 10.0,
       "placed_at": "2026-12-25T14:39:05.844404+00:00",
       "settle_ts": 1798218000.0007935,
-      "status": "open"
+      "status": "settled",
+      "settle_spot": 49452.82,
+      "winning_side": "NO",
+      "won": true,
+      "payout": 13.2979,
+      "pnl": 3.2979,
+      "settled_at": "2026-12-25T20:10:29.116964+00:00"
     }
   ]
 }
