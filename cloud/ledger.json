@@ -4145,6 +4145,18 @@
       "placed_at": "2026-12-25T00:35:17.886063+00:00",
       "settle_ts": 1798218000.000783,
       "status": "open"
+    },
+    {
+      "conditionId": "0x0118edad3ae7379d5e785f6550efe91752000000000000000000000000000000",
+      "strike": 50000.0,
+      "question": "Will the price of Bitcoin be above $50,000 on December 25?",
+      "side": "NO",
+      "entry_price": 0.752,
+      "shares": 13.2979,
+      "stake": 10.0,
+      "placed_at": "2026-12-25T14:39:05.844404+00:00",
+      "settle_ts": 1798218000.0007935,
+      "status": "open"
     }
   ]
 }
