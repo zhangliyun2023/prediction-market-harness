@@ -4295,6 +4295,18 @@
       "placed_at": "2027-01-01T03:15:48.122462+00:00",
       "settle_ts": 1798822800.0011768,
       "status": "open"
+    },
+    {
+      "conditionId": "0x01c95a5aa31f506a23ac88c5e1505cf5a8000000000000000000000000000000",
+      "strike": 50000.0,
+      "question": "Will the price of Bitcoin be above $50,000 on January 1?",
+      "side": "NO",
+      "entry_price": 0.82,
+      "shares": 12.1951,
+      "stake": 10.0,
+      "placed_at": "2027-01-01T11:39:14.510752+00:00",
+      "settle_ts": 1798822800.0010648,
+      "status": "open"
     }
   ]
 }
