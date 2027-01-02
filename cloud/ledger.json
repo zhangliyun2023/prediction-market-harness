@@ -4319,6 +4319,18 @@
       "payout": 12.1951,
       "pnl": 2.1951,
       "settled_at": "2027-01-01T19:02:38.862279+00:00"
+    },
+    {
+      "conditionId": "0x01e410c20ca946884f396daeb8c7a28193000000000000000000000000000000",
+      "strike": 48000.0,
+      "question": "Will the price of Bitcoin be above $48,000 on January 2?",
+      "side": "YES",
+      "entry_price": 0.155,
+      "shares": 64.5161,
+      "stake": 10.0,
+      "placed_at": "2027-01-02T00:42:50.872708+00:00",
+      "settle_ts": 1798909200.0009842,
+      "status": "open"
     }
   ]
 }
